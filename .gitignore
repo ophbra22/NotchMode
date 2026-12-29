@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Build output
+build/
+
+# dev-loop.sh scratch files
+.request
+.result.log
+.result.tmp
